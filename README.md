@@ -1,221 +1,120 @@
 <div align="center">
 
-# 👨‍💻 Dimantha Theekshana
+# Hi, I'm Dimantha Theekshana
 
-### Full Stack Developer | AI Enthusiast | Problem Solver
+**Associate Software Engineer at Navitsa · Full Stack Developer · Colombo, Sri Lanka**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=3B82F6&center=true&vCenter=true&random=false&width=600&lines=Associate+Software+Engineer+%40+Navitsa;Building+Scalable+Web+Solutions;Spring+Boot+%E2%80%A2+React+%E2%80%A2+Angular+Expert;Passionate+About+Clean+Code" alt="Typing SVG" />
+<a href="https://portfolio-nu-five-64.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3500&pause=800&color=3B82F6&center=true&vCenter=true&width=560&lines=Building+scalable+web+applications;Spring+Boot+%C2%B7+React+%C2%B7+Angular;Exploring+Cloud%2C+DevOps+and+AI%2FML" alt="Typing intro" />
+</a>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-4A90E2?style=for-the-badge)](https://portfolio-nu-five-64.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dimanthatheekshana12345@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dimantha-theekshana)
+<p>
+  <a href="https://portfolio-nu-five-64.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/dimantha-theekshana"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:dimanthatheekshana12345@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/dimanthath48913"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
 </div>
 
 ---
 
-## 🎯 About Me
+### About me
 
-```typescript
-const dimantha = {
-    location: "Colombo, Sri Lanka 🇱🇰",
-    role: "Associate Software Engineer @Navitsa",
-    education: "ICET Student",
-    currentFocus: ["Spring Boot Microservices", "Cloud Architecture", "DevOps"],
-    passions: ["Clean Code", "3D Modeling", "AI/ML Innovation"],
-    lifePhilosophy: "Build solutions that matter, write code that lasts"
-};
-```
+I'm a full stack developer who builds reliable, maintainable web applications, mainly with **Spring Boot** on the backend and **React** or **Angular** on the frontend. I'm studying at **ICET** and working as an Associate Software Engineer at **Navitsa**, where I focus on writing clean code that's easy for the next developer to work with.
 
-<details>
-<summary>📌 What I'm up to</summary>
-<br>
-
-- 🔨 Building a comprehensive **Mos Burger Management System** with Spring Boot
-- 📚 Deep diving into **AWS Cloud Services** and **Kubernetes**
-- 🤝 Actively seeking **open source collaboration** opportunities
-- 🎨 Creating 3D models and exploring **Blender** in my free time
-- 💡 Experimenting with **AI/ML** applications in real-world problems
-
-</details>
+- 🔭 **Currently building:** a restaurant management system for Mos Burger with Spring Boot
+- 🌱 **Currently learning:** AWS, Kubernetes, and microservice architecture
+- 🤝 **Open to:** open-source collaboration, internships, and freelance projects
+- 🎨 **Outside of code:** 3D modeling in Blender and experimenting with AI/ML
 
 ---
 
-## 🛠️ Technology Arsenal
+### Tech stack
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
-
-### 🎨 Frontend Mastery
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-
-</td>
-<td align="center" width="50%">
-
-### ⚙️ Backend Excellence
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-
-### 🗄️ Database & Storage
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-</td>
-<td align="center" width="50%">
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td align="center" colspan="2">
-
-### 📱 Mobile & Design
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,ts,js,python,cs&theme=dark" alt="Languages" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,vue,nextjs,tailwind&theme=dark" alt="Frontend" /></td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,nodejs&theme=dark" alt="Backend" /></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,docker,vercel,git&theme=dark" alt="Cloud and DevOps" /></td>
+  </tr>
+  <tr>
+    <td><b>Mobile &amp; Design</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,figma,blender&theme=dark" alt="Mobile and Design" /></td>
+  </tr>
 </table>
 
 ---
 
-## 📊 GitHub Analytics
+### Featured projects
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dimantha2004&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=C9D1D9&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dimantha2004&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=C9D1D9&langs_count=8" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dimantha2004&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=3B82F6&ring=3B82F6&fire=F59E0B&currStreakLabel=C9D1D9" alt="GitHub Streak" />
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🍔 Mos Burger Management System</h4>
+      <p>A backend for restaurant operations: order processing, inventory tracking, and customer management, exposed through a REST API.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+        <img src="https://img.shields.io/badge/REST_API-334155?style=flat-square" alt="REST API" />
+      </p>
+      <a href="https://github.com/dimantha2004/Mos_Burger_Shop_Backend_by_Springboot"><b>View repository →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 Personal Portfolio</h4>
+      <p>A responsive portfolio site that shows my projects and skills, built for speed and smooth animations.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      </p>
+      <a href="https://portfolio-nu-five-64.vercel.app/"><b>Live demo →</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🏅 Achievements & Contributions
+### GitHub activity
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=dimantha2004&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dimantha2004&show_icons=true&hide_border=true&count_private=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=C9D1D9&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dimantha2004&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=3B82F6&text_color=C9D1D9" alt="Top languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com/?user=dimantha2004&hide_border=true&background=0D1117&stroke=3B82F6&ring=3B82F6&fire=F59E0B&currStreakLabel=3B82F6&sideLabels=C9D1D9&dates=8B949E&sideNums=C9D1D9&currStreakNum=C9D1D9" alt="GitHub streak" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dimantha2004&custom_title=Contribution%20Timeline&bg_color=0D1117&color=3B82F6&line=3B82F6&point=C9D1D9&area=true&hide_border=true" />
-</div>
+<br />
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dimantha2004/dimantha2004/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dimantha2004/dimantha2004/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dimantha2004/dimantha2004/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dimantha2004/dimantha2004/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dimantha2004/dimantha2004/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/dimantha2004/dimantha2004/output/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
 <div align="center">
 
-<a href="https://github.com/dimantha2004/Mos_Burger_Shop_Backend_by_Springboot">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=dimantha2004&repo=Mos_Burger_Shop_Backend_by_Springboot&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=3B82F6&text_color=C9D1D9" />
-</a>
+**Open to collaboration and new opportunities. The best way to reach me is [email](mailto:contactme.dimantha@gmail.com) or [LinkedIn](https://www.linkedin.com/in/theekshana-dimantha-b9803536b).**
 
-</div>
-
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🍔 Mos Burger System
-**Enterprise Restaurant Management**
-
-`Spring Boot` `MySQL` `REST API` `Microservices`
-
-Complete POS system featuring order processing, inventory tracking, and customer management with real-time analytics.
-
-</td>
-<td width="50%">
-
-### 🌐 Personal Portfolio
-**Modern Web Showcase**
-
-`React` `Tailwind CSS` `Vercel` `Responsive`
-
-Sleek portfolio demonstrating projects and skills with smooth animations and optimal performance.
-
-🔗 [Live Demo](https://portfolio-nu-five-64.vercel.app/)
-
-</td>
-</tr>
-</table>
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center" width="25%">
-<a href="https://portfolio-nu-five-64.vercel.app/">
-<img src="https://img.icons8.com/fluency/96/000000/domain.png" width="50" height="50" alt="Portfolio"/>
-<br><b>Portfolio</b>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://linkedin.com/in/dimantha-theekshana">
-<img src="https://img.icons8.com/fluency/96/000000/linkedin.png" width="50" height="50" alt="LinkedIn"/>
-<br><b>LinkedIn</b>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="mailto:dimanthatheekshana12345@gmail.com">
-<img src="https://img.icons8.com/fluency/96/000000/gmail.png" width="50" height="50" alt="Email"/>
-<br><b>Email</b>
-</a>
-</td>
-<td align="center" width="25%">
-<a href="https://twitter.com/dimanthath48913">
-<img src="https://img.icons8.com/fluency/96/000000/twitter.png" width="50" height="50" alt="Twitter"/>
-<br><b>Twitter</b>
-</a>
-</td>
-</tr>
-</table>
-
----
-
-<img src="https://komarev.com/ghpvc/?username=dimantha2004&label=Profile%20Views&color=3B82F6&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/dimantha2004?label=Followers&style=flat-square&color=3B82F6" alt="followers" />
-
-### 💭 Developer Wisdom
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-
----
-
-<sub>⚡ Crafted with passion and precision | Open to collaborations and opportunities</sub>
+<img src="https://komarev.com/ghpvc/?username=dimantha2004&label=Profile%20views&color=3B82F6&style=flat-square" alt="Profile views" />
 
 </div>
