@@ -93,35 +93,6 @@ I'm an **Associate Software Engineer at Navitsa** and a full stack developer who
 
 ---
 
-### Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🍔 Mos Burger Management System</h4>
-      <p>A backend for restaurant operations: order processing, inventory tracking, and customer management, exposed through a REST API.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/REST_API-334155?style=flat-square" alt="REST API" />
-      </p>
-      <a href="https://github.com/dimantha2004/Mos_Burger_Shop_Backend_by_Springboot"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 Personal Portfolio</h4>
-      <p>A responsive portfolio site that shows my projects and skills, built for speed and smooth animations.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-      </p>
-      <a href="https://portfolio-nu-five-64.vercel.app/"><b>Live demo →</b></a>
-    </td>
-  </tr>
-</table>
-
----
-
 ### GitHub activity
 
 <div align="center">
